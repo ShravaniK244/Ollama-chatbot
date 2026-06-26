@@ -1,0 +1,13 @@
+.layout {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #0f172a;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}

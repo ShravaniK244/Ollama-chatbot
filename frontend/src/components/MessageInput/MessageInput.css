@@ -1,0 +1,66 @@
+.input-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 18px;
+
+  background: #111827;
+  border-top: 1px solid #1f2937;
+}
+
+.chat-input {
+  flex: 1;
+
+  padding: 14px 18px;
+
+  border-radius: 14px;
+  border: 1px solid #374151;
+
+  outline: none;
+
+  background: #1f2937;
+  color: white;
+
+  font-size: 15px;
+  font-family: inherit;
+
+  transition: 0.25s;
+}
+
+.chat-input::placeholder {
+  color: #9ca3af;
+}
+
+.chat-input:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, .25);
+}
+
+.send-button {
+  width: 48px;
+  height: 48px;
+
+  border: none;
+  border-radius: 14px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #7c3aed;
+  color: white;
+
+  cursor: pointer;
+
+  transition: .2s;
+}
+
+.send-button:hover:not(:disabled) {
+  background: #6d28d9;
+}
+
+.send-button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
