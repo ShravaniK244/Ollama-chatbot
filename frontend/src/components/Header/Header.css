@@ -1,13 +1,12 @@
-.header {
+﻿.header {
   height: 72px;
-  background: #111827;
+  background: rgba(15, 23, 42, 0.96);
   border-bottom: 1px solid #1f2937;
-
   display: flex;
   justify-content: space-between;
   align-items: center;
-
   padding: 0 24px;
+  backdrop-filter: blur(14px);
 }
 
 .logo {
@@ -18,19 +17,20 @@
 
 .logo h2 {
   font-size: 20px;
+  letter-spacing: -0.03em;
 }
 
 .logo span {
-  color: #9ca3af;
-  font-size: 14px;
+  color: #94a3b8;
+  font-size: 13px;
 }
 
 .status {
   display: flex;
   align-items: center;
   gap: 8px;
-
-  color: #22c55e;
+  color: #86efac;
+  font-size: 14px;
 }
 
 .dot {
@@ -38,4 +38,8 @@
   height: 10px;
   border-radius: 50%;
   background: #22c55e;
+}
+
+.dot.offline {
+  background: #f97316;
 }
