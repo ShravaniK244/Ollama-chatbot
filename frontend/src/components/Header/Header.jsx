@@ -1,7 +1,7 @@
 import "./Header.css";
 import { Bot } from "lucide-react";
 
-export default function Header() {
+export default function Header({ online }) {
   return (
     <header className="header">
       <div className="logo">
@@ -13,8 +13,8 @@ export default function Header() {
       </div>
 
       <div className="status">
-        <span className="dot"></span>
-        Connected
+        <span className={`dot ${online ? "online" : "offline"}`} />
+        {online ? "Connected" : "Offline"}
       </div>
     </header>
   );

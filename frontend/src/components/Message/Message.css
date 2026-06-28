@@ -1,14 +1,20 @@
 .message {
   display: flex;
   gap: 14px;
-
   margin-bottom: 20px;
-
   align-items: flex-start;
+  animation-duration: 240ms;
+  animation-timing-function: ease-out;
+  animation-fill-mode: both;
 }
 
 .user-message {
   flex-direction: row-reverse;
+  animation-name: slideInRight;
+}
+
+.assistant-message {
+  animation-name: slideInLeft;
 }
 
 .avatar {
